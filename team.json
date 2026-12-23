@@ -1,0 +1,29 @@
+{
+  "repo": "",
+  "members": [
+    {
+      "name": "Khalid Mohamed Khalid",
+      "id": "23011989",
+      "part": "Cluster, HAProxy and failover"
+    },
+    {
+      "name": "Abdlrahman atta elmanan",
+      "id": "23012195",
+      "part": "Schema, ERD and data distribution"
+    },
+    {
+      "name": "Mohamed Haytham Mohamed",
+      "id": "23012206",
+      "part": "Transactions, retries and idempotency"
+    },
+    {
+      "name": "Mustafa Munzir",
+      "id": "23012158",
+      "part": "REST API, CLI and load/stress tests"
+    }
+    {
+      "name": "Almustafa Osama",
+      "id": "23011668"
+    }
+  ]
+}

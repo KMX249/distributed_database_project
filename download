@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+
+*.log
+
+# Local database data (if anyone mounts a host folder instead of Docker volumes)
+cockroach-data/
+node1/
+node2/
+node3/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
