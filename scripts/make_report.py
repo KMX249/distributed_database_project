@@ -281,8 +281,8 @@ def story():
                 f"<font name='Courier'>docker compose kill</font>, which gives it no time to say goodbye, and at second {d['restarted_at']:.0f} we started it again."),
               figure(chart_failure(d), "Figure 4. Transfers per second and the work of each node while one node is down."),
               phase_table(d), P(failure_sentence(d)), checks(d),
-              P("When a node dies, the ranges it was leading have to wait until its lease ends and another copy takes over. Transfers that need those ranges are slow for that moment, "
-                "and the others continue. When the node comes back it copies what it missed from the other two.")]
+              P("When a node dies, the ranges it was leading have to wait until its lease ends and another copy takes over. Our clients all hit those ranges quickly, so transfers stopped for a few seconds, "
+                "then went on with no loss. When the node comes back it copies what it missed from the other two.")]
     else:
         s.append(missing())
 
@@ -305,7 +305,7 @@ def story():
 
     s += [P("6. Limits", H1),
           P("The cluster survives one dead node, not two: with one copy left there is no majority, and it stops until a second node is back. "
-            "All three nodes run on one laptop, so the test shows how the cluster behaves but not how fast it would be on real machines with a network between them. "
+            "All three nodes run on one machine, so the test shows how the cluster behaves but not how fast it would be on real machines with a network between them. "
             "The cluster runs with --insecure and the API has no login, which is fine for a demo only. When HAProxy is down, new connections all go to the first node that answers, so the load isn't balanced until HAProxy is back."),
           P("Trade-offs we accepted: the balance is stored twice (in accounts and as the sum of the ledger), which costs one extra write per side but makes reads fast and lets the audit catch bugs. "
             "A very busy single account is a bottleneck by design, because transfers on it wait in line for its row lock; spreading accounts over many ranges helps the whole bank, not one account. "
