@@ -12,11 +12,11 @@ from .common import save
 
 def spread(conn, table):
     one = lambda sql: dict(conn.execute(sql).fetchall())
-    ranges = f"[SHOW RANGES FROM {table}]"
+    ranges = f"[SHOW RANGES FROM {table} WITH DETAILS]"
     return {
         "ranges": conn.execute(f"SELECT count(*) FROM {ranges}").fetchone()[0],
         "leaseholders": one(f"SELECT lease_holder, count(*) FROM {ranges} GROUP BY 1 ORDER BY 1"),
-        "replicas": one(f"SELECT unnest(replicas) AS node, count(*) FROM {ranges} GROUP BY 1 ORDER BY 1"),
+        "replicas": one(f"SELECT node, count(*) FROM (SELECT unnest(replicas) AS node FROM {ranges}) AS r GROUP BY 1 ORDER BY 1"),
     }
 
 

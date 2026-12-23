@@ -1,0 +1,288 @@
+{
+  "node": "haproxy",
+  "workers": 24,
+  "seconds": 45,
+  "killed_at": 10.0,
+  "restarted_at": 25.0,
+  "status": {
+    "201": 1756,
+    "200": 3
+  },
+  "db_stats": {
+    "committed": 1760,
+    "idempotent_replay": 3,
+    "retry_connection": 24,
+    "retry_serialization": 2
+  },
+  "phases": {
+    "before": {
+      "seconds": 10.0,
+      "transfers": 392,
+      "per_second": 39.2,
+      "p50_ms": 511.1,
+      "p99_ms": 1636.1
+    },
+    "down": {
+      "seconds": 15.0,
+      "transfers": 563,
+      "per_second": 37.6,
+      "p50_ms": 545.4,
+      "p99_ms": 2121.3
+    },
+    "back": {
+      "seconds": 20.0,
+      "transfers": 780,
+      "per_second": 39.0,
+      "p50_ms": 500.6,
+      "p99_ms": 1883.5
+    }
+  },
+  "longest_pause_s": 0.68,
+  "slowest_s": 3.49,
+  "client_resends": 0,
+  "per_second": [
+    19,
+    33,
+    50,
+    42,
+    44,
+    34,
+    43,
+    44,
+    40,
+    43,
+    10,
+    36,
+    35,
+    49,
+    36,
+    29,
+    37,
+    44,
+    41,
+    52,
+    33,
+    36,
+    42,
+    44,
+    39,
+    28,
+    29,
+    40,
+    46,
+    36,
+    40,
+    39,
+    36,
+    44,
+    37,
+    46,
+    40,
+    35,
+    39,
+    40,
+    38,
+    42,
+    44,
+    41,
+    40
+  ],
+  "node_sql_per_second": [
+    {
+      "t": 2.3,
+      "roach1": 92.0,
+      "roach2": 99.2,
+      "roach3": 86.8
+    },
+    {
+      "t": 3.9,
+      "roach1": 129.8,
+      "roach2": 133.7,
+      "roach3": 106.1
+    },
+    {
+      "t": 5.4,
+      "roach1": 105.6,
+      "roach2": 121.4,
+      "roach3": 99.9
+    },
+    {
+      "t": 6.9,
+      "roach1": 125.4,
+      "roach2": 123.3,
+      "roach3": 94.7
+    },
+    {
+      "t": 8.4,
+      "roach1": 116.1,
+      "roach2": 101.3,
+      "roach3": 93.5
+    },
+    {
+      "t": 10.3,
+      "roach1": 90.0,
+      "roach2": 100.5,
+      "roach3": 103.2
+    },
+    {
+      "t": 11.8,
+      "roach1": 182.7,
+      "roach2": 31.2,
+      "roach3": 15.2
+    },
+    {
+      "t": 13.2,
+      "roach1": 285.3,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 14.8,
+      "roach1": 314.3,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 16.4,
+      "roach1": 290.4,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 17.8,
+      "roach1": 321.0,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 19.2,
+      "roach1": 338.8,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 20.6,
+      "roach1": 364.5,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 22.0,
+      "roach1": 276.8,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 23.5,
+      "roach1": 294.8,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 24.9,
+      "roach1": 373.4,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 26.6,
+      "roach1": 208.5,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 28.0,
+      "roach1": 326.2,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 29.5,
+      "roach1": 323.1,
+      "roach2": 0.0,
+      "roach3": 0.0
+    },
+    {
+      "t": 31.1,
+      "roach1": 261.6,
+      "roach2": 15.5,
+      "roach3": 20.6
+    },
+    {
+      "t": 32.7,
+      "roach1": 118.2,
+      "roach2": 98.1,
+      "roach3": 99.3
+    },
+    {
+      "t": 34.2,
+      "roach1": 135.0,
+      "roach2": 99.8,
+      "roach3": 115.4
+    },
+    {
+      "t": 35.9,
+      "roach1": 113.8,
+      "roach2": 99.4,
+      "roach3": 109.0
+    },
+    {
+      "t": 37.5,
+      "roach1": 124.6,
+      "roach2": 111.2,
+      "roach3": 96.0
+    },
+    {
+      "t": 39.0,
+      "roach1": 112.2,
+      "roach2": 110.2,
+      "roach3": 99.5
+    },
+    {
+      "t": 40.6,
+      "roach1": 91.1,
+      "roach2": 106.6,
+      "roach3": 101.7
+    },
+    {
+      "t": 42.1,
+      "roach1": 99.0,
+      "roach2": 110.7,
+      "roach3": 129.0
+    },
+    {
+      "t": 43.6,
+      "roach1": 115.4,
+      "roach2": 102.5,
+      "roach3": 102.5
+    },
+    {
+      "t": 45.1,
+      "roach1": 107.8,
+      "roach2": 100.1,
+      "roach3": 119.4
+    }
+  ],
+  "checks": [
+    {
+      "check": "no request failed for good",
+      "ok": true,
+      "detail": "{201: 1756, 200: 3}"
+    },
+    {
+      "check": "each accepted transfer applied exactly once",
+      "ok": true,
+      "detail": "1759 accepted, 1759 in the database"
+    },
+    {
+      "check": "the books balance",
+      "ok": true,
+      "detail": "total 2001720.00"
+    },
+    {
+      "check": "transfers went on while it was down",
+      "ok": true,
+      "detail": "563 transfers"
+    }
+  ]
+}

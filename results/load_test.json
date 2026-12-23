@@ -1,0 +1,59 @@
+{
+  "workers": 32,
+  "accounts": 200,
+  "duplicate_rate": 0.05,
+  "seconds": 60.6,
+  "requests": 2799,
+  "per_second": 46.2,
+  "p50_ms": 571.0,
+  "p95_ms": 1454.6,
+  "p99_ms": 2069.5,
+  "status": {
+    "201": 2668,
+    "200": 131
+  },
+  "db_stats": {
+    "committed": 2801,
+    "idempotent_replay": 131,
+    "retry_serialization": 21
+  },
+  "nodes": {
+    "roach1": {
+      "sql_queries": 7518.0,
+      "kv_batches": 7996.0,
+      "leaseholders": 48.0
+    },
+    "roach2": {
+      "sql_queries": 6824.0,
+      "kv_batches": 37734.0,
+      "leaseholders": 40.0
+    },
+    "roach3": {
+      "sql_queries": 7805.0,
+      "kv_batches": 49725.0,
+      "leaseholders": 41.0
+    }
+  },
+  "checks": [
+    {
+      "check": "no request failed for good",
+      "ok": true,
+      "detail": "{201: 2668, 200: 131}"
+    },
+    {
+      "check": "each accepted transfer applied exactly once",
+      "ok": true,
+      "detail": "2668 accepted, 2668 in the database"
+    },
+    {
+      "check": "the books balance",
+      "ok": true,
+      "detail": "total 2000000.00"
+    },
+    {
+      "check": "every node ran at least 20% of the SQL",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

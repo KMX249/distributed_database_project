@@ -1,0 +1,45 @@
+{
+  "workers": 50,
+  "requests": 500,
+  "db_stats": {
+    "committed": 1077,
+    "idempotent_replay": 49,
+    "retry_timeout": 10
+  },
+  "conflict_stats": {
+    "committed": 2,
+    "retry_serialization": 1
+  },
+  "checks": [
+    {
+      "check": "A. all accounts created",
+      "ok": true,
+      "detail": "500 of 500"
+    },
+    {
+      "check": "B. no lost update",
+      "ok": true,
+      "detail": "HTTP {201: 500}, balances 0.00 and 500.00"
+    },
+    {
+      "check": "C. applied exactly once",
+      "ok": true,
+      "detail": "HTTP {200: 49, 201: 1}, money moved 100.00"
+    },
+    {
+      "check": "D. no overdraft",
+      "ok": true,
+      "detail": "HTTP {422: 40, 201: 10}, balance left 0.00"
+    },
+    {
+      "check": "E. 40001 was retried and both deposits count",
+      "ok": true,
+      "detail": "attempts {'first': 1, 'second': 2}, retries 1, balance 120.00"
+    },
+    {
+      "check": "the books balance",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

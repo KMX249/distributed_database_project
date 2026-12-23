@@ -1,0 +1,53 @@
+{
+  "accounts": {
+    "ranges": 9,
+    "leaseholders": {
+      "1": 4,
+      "2": 2,
+      "3": 3
+    },
+    "replicas": {
+      "1": 9,
+      "2": 9,
+      "3": 9
+    }
+  },
+  "transfers": {
+    "ranges": 25,
+    "leaseholders": {
+      "1": 9,
+      "2": 8,
+      "3": 8
+    },
+    "replicas": {
+      "1": 25,
+      "2": 25,
+      "3": 25
+    }
+  },
+  "ledger_entries": {
+    "ranges": 15,
+    "leaseholders": {
+      "1": 3,
+      "2": 9,
+      "3": 3
+    },
+    "replicas": {
+      "1": 15,
+      "2": 15,
+      "3": 15
+    }
+  },
+  "ledger_entries@one_entry_per_side": {
+    "ranges": 8,
+    "leaseholders": {
+      "2": 7,
+      "3": 1
+    },
+    "replicas": {
+      "1": 8,
+      "2": 8,
+      "3": 8
+    }
+  }
+}
